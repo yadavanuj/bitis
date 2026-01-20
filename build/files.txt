@@ -1,0 +1,12 @@
+docs/index.md
+
+docs/setup/00-intro.md docs/setup/01-installation.md docs/setup/02-venv.md
+
+docs/basics/01-variables.md docs/basics/02-control-flow.md docs/basics/03-functions.md docs/basics/04-strings.md docs/basics/05-lists.md docs/basics/06-dicts.md docs/basics/07-sets.md docs/basics/08-tuples.md
+
+docs/oops/01-whyopps.md docs/oops/02-classesobjects.md docs/oops/03-inheritance.md docs/oops/04-composition.md docs/oops/05-dunder.md docs/oops/06-dataclasses.md docs/oops/07-immutability.md docs/oops/08-modules.md
+
+docs/dsa/01-arrays.md docs/dsa/02-strings.md docs/dsa/03-hashmaps.md docs/dsa/04-stacks.md docs/dsa/05-queues.md docs/dsa/06-heaps.md docs/dsa/07-linkedlists.md docs/dsa/08-trees.md docs/dsa/09-graphs.md
+
+docs/algorithms/01-sorting.md docs/algorithms/02-searching.md docs/algorithms/03-recursion.md docs/algorithms/04-dp.md docs/algorithms/05-greedy.md docs/algorithms/06-backtracking.md
+
